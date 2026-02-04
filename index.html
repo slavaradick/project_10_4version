@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Люди, изменившие мир</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="lang-toggle" class="lang-toggle">EN</button>
+    
+    <header class="header">
+        <div class="container">
+            <p class="project-info" data-i18n="project-info">Итоговый проект по теме "Люди, изменившие мир"</p>
+            <h1 class="header-title" data-i18n="header-title">Люди, изменившие мир</h1>
+            <p class="header-subtitle" data-i18n="header-subtitle">Великие личности, оставившие след в истории</p>
+            <p class="author-info" data-i18n="author-info">Автор проекта: ученик 10 класса Разуменской СОШ №4 "Вектор Успеха" - Фролов Вячеслав</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <!-- Герой-секция -->
+            <section class="hero-quote">
+                <p class="hero-quote-text" data-i18n="hero-quote">Один человек способен изменить траекторию целого мира.</p>
+                <p class="hero-quote-author" data-i18n="hero-quote-author">Идея проекта</p>
+                <p class="hero-quote-subtitle" data-i18n="hero-quote-subtitle">Истории, которые вдохновляют действовать.</p>
+            </section>
+
+            <!-- Блок "О проекте" -->
+            <section class="about-project">
+                <h2 data-i18n="about-project">О проекте</h2>
+                <h3 data-i18n="project-goal">Цель проекта</h3>
+                <p data-i18n="project-goal-text">Изучить жизни и достижения великих людей, которые кардинально изменили мир своими инновациями и идеями. Показать, как один человек может повлиять на миллиарды людей и изменить ход истории.</p>
+                <h3 data-i18n="why-topic">Почему выбрана эта тема</h3>
+                <p data-i18n="why-topic-text">Тема "Люди, изменившие мир" выбрана потому, что она демонстрирует силу человеческого духа, инноваций и настойчивости. Эти люди показали, что с помощью технологий, творчества и упорства можно изменить мир к лучшему. Их истории вдохновляют и мотивируют.</p>
+            </section>
+
+            <!-- УДАЛЕНО: Интерактивный сторилайн -->
+            <!-- Ранее здесь был блок <section class="storyline">...</section> -->
+
+            <!-- Мини-блок вдохновения -->
+            <section class="impact-band">
+                <div class="impact-item">
+                    <div class="impact-title" data-i18n="impact-title1">7 личностей</div>
+                    <p class="impact-text" data-i18n="impact-text1">От науки до бизнеса — разные пути к изменению мира.</p>
+                </div>
+                <div class="impact-item">
+                    <div class="impact-title" data-i18n="impact-title2">1 общая черта</div>
+                    <p class="impact-text" data-i18n="impact-text2">Смелость мыслить шире привычного и доводить идеи до результата.</p>
+                </div>
+                <div class="impact-item">
+                    <div class="impact-title" data-i18n="impact-title3">Наследие сегодня</div>
+                    <p class="impact-text" data-i18n="impact-text3">Их решения влияют на то, как мы общаемся, учимся и работаем.</p>
+                </div>
+            </section>
+
+            <!-- Карта влияния -->
+            <section class="influence-map">
+                <h2 data-i18n="influence-map-title">Карта влияния</h2>
+                <p class="influence-map-subtitle" data-i18n="influence-map-subtitle">Где идеи этих людей сильнее всего меняют мир.</p>
+                <div class="influence-grid">
+                    <div class="influence-card">
+                        <span class="influence-icon">⚛️</span>
+                        <h3 data-i18n="map-science-title">Наука</h3>
+                        <p data-i18n="map-science-text">Новые теории и открытия раздвигают границы возможного.</p>
+                    </div>
+                    <div class="influence-card">
+                        <span class="influence-icon">💼</span>
+                        <h3 data-i18n="map-business-title">Бизнес</h3>
+                        <p data-i18n="map-business-text">Компании и продукты меняют рынок и привычки людей.</p>
+                    </div>
+                    <div class="influence-card">
+                        <span class="influence-icon">⚙️</span>
+                        <h3 data-i18n="map-tech-title">Технологии</h3>
+                        <p data-i18n="map-tech-text">Инновации ускоряют прогресс и соединяют людей.</p>
+                    </div>
+                    <div class="influence-card">
+                        <span class="influence-icon">🎭</span>
+                        <h3 data-i18n="map-culture-title">Культура</h3>
+                        <p data-i18n="map-culture-text">Идеи формируют новые ценности и образ жизни.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="people-list">
+                <!-- Марк Цукерберг -->
+                <a href="person1.html" class="person-card" data-person="1">
+                    <div class="person-image">
+                        <img src="images/mark-zuckerberg.jpg" alt="Марк Цукерберг" class="photo">
+                    </div>
+                    <div class="person-content">
+                        <h2 class="person-name" data-i18n="mark-title">Марк Цукерберг</h2>
+                        <p class="person-description" data-i18n="mark-description">Создатель и CEO Facebook (Meta), который изменил способ общения миллиардов людей по всему миру. Основатель одной из самых влиятельных технологических компаний современности.</p>
+
+                        <div class="person-extras">
+                            <div class="epoch-line">
+                                <span class="epoch-badge epoch-modern" data-i18n="mark-epoch">XXI век</span>
+                            </div>
+                            <div class="badges">
+                                <span class="badge" data-i18n="mark-badge1">Социальные сети 🧑‍🤝‍🧑</span>
+                                <span class="badge" data-i18n="mark-badge2">Метавселенная 🕶️</span>
+                            </div>
+                            <p class="mini-quote" data-i18n="mark-quote">Ключевая идея: соединить людей.</p>
+                        </div>
+
+                        <span class="person-link" data-i18n="learn-more">Узнать больше →</span>
+                    </div>
+                </a>
+
+                <!-- Павел Дуров -->
+                <a href="person2.html" class="person-card" data-person="2">
+                    <div class="person-image">
+                        <img src="images/pavel-durov.jpg" alt="Павел Дуров" class="photo">
+                    </div>
+                    <div class="person-content">
+                        <h2 class="person-name" data-i18n="pavel-title">Павел Дуров</h2>
+                        <p class="person-description" data-i18n="pavel-description">Создатель социальной сети ВКонтакте и мессенджера Telegram. Российский предприниматель, который создал одну из самых популярных платформ для общения и обмена информацией.</p>
+
+                        <!-- Детали -->
+                        <div class="person-extras">
+                            <div class="epoch-line">
+                                <span class="epoch-badge epoch-modern" data-i18n="pavel-epoch">XXI век</span>
+                            </div>
+                            <div class="badges">
+                                <span class="badge" data-i18n="pavel-badge1">Приватность 🔐</span>
+                                <span class="badge" data-i18n="pavel-badge2">Мессенджер ✈️</span>
+                            </div>
+                            <p class="mini-quote" data-i18n="pavel-quote">Свобода слова и приватность.</p>
+                        </div>
+
+                        <span class="person-link" data-i18n="learn-more">Узнать больше →</span>
+                    </div>
+                </a>
+
+                <!-- Илон Маск -->
+                <a href="person3.html" class="person-card" data-person="3">
+                    <div class="person-image">
+                        <img src="images/elon-musk.jpg" alt="Илон Маск" class="photo">
+                    </div>
+                    <div class="person-content">
+                        <h2 class="person-name" data-i18n="elon-title">Илон Маск</h2>
+                        <p class="person-description" data-i18n="elon-description">Основатель SpaceX, Tesla и других инновационных компаний. Визионер, который работает над освоением космоса, развитием электромобилей и созданием экологически чистой энергии.</p>
+
+                        <!-- Детали -->
+                        <div class="person-extras">
+                            <div class="epoch-line">
+                                <span class="epoch-badge epoch-transition" data-i18n="elon-epoch">XX-XXI век</span>
+                            </div>
+                            <div class="badges">
+                                <span class="badge" data-i18n="elon-badge1">Космос 🚀</span>
+                                <span class="badge" data-i18n="elon-badge2">Электромобили ⚡️</span>
+                            </div>
+                            <p class="mini-quote" data-i18n="elon-quote">Сделать жизнь мультипланетной.</p>
+                        </div>
+
+                        <span class="person-link" data-i18n="learn-more">Узнать больше →</span>
+                    </div>
+                </a>
+
+                <!-- Билл Гейтс -->
+                <a href="person4.html" class="person-card" data-person="4">
+                    <div class="person-image">
+                        <img src="images/bill-gates.jpg" alt="Билл Гейтс" class="photo">
+                    </div>
+                    <div class="person-content">
+                        <h2 class="person-name" data-i18n="bill-title">Билл Гейтс</h2>
+                        <p class="person-description" data-i18n="bill-description">Сооснователь Microsoft, компании, которая сделала персональные компьютеры доступными для миллионов людей. Филантроп, основатель крупнейшего благотворительного фонда в мире.</p>
+
+                        <!-- Детали -->
+                        <div class="person-extras">
+                            <div class="epoch-line">
+                                <span class="epoch-badge epoch-transition" data-i18n="bill-epoch">XX-XXI век</span>
+                            </div>
+                            <div class="badges">
+                                <span class="badge" data-i18n="bill-badge1">Софт 💻</span>
+                                <span class="badge" data-i18n="bill-badge2">Филантропия ❤️</span>
+                            </div>
+                            <p class="mini-quote" data-i18n="bill-quote">Компьютер на каждом столе.</p>
+                        </div>
+
+                        <span class="person-link" data-i18n="learn-more">Узнать больше →</span>
+                    </div>
+                </a>
+
+                <!-- Стив Джобс -->
+                <a href="person5.html" class="person-card" data-person="5">
+                    <div class="person-image">
+                        <img src="images/steve-jobs.jpg" alt="Стив Джобс" class="photo">
+                    </div>
+                    <div class="person-content">
+                        <h2 class="person-name" data-i18n="steve-title">Стив Джобс</h2>
+                        <p class="person-description" data-i18n="steve-description">Сооснователь Apple Inc., человек, который изменил индустрию технологий своими инновационными продуктами: iPhone, iPad, iPod. Один из величайших визионеров в истории технологий.</p>
+
+                        <!-- Детали -->
+                        <div class="person-extras">
+                            <div class="epoch-line">
+                                <span class="epoch-badge epoch-transition" data-i18n="steve-epoch">XX-XXI век</span>
+                            </div>
+                            <div class="badges">
+                                <span class="badge" data-i18n="steve-badge1">Дизайн 🎨</span>
+                                <span class="badge" data-i18n="steve-badge2">Продукты 📱</span>
+                            </div>
+                            <p class="mini-quote" data-i18n="steve-quote">Сделать технологии человеческими.</p>
+                        </div>
+
+                        <span class="person-link" data-i18n="learn-more">Узнать больше →</span>
+                    </div>
+                </a>
+
+                <!-- Альберт Эйнштейн -->
+                <a href="person6.html" class="person-card" data-person="6">
+                    <div class="person-image">
+                        <img src="images/einstein.jpg" alt="Альберт Эйнштейн" class="photo">
+                    </div>
+                    <div class="person-content">
+                        <h2 class="person-name" data-i18n="einstein-title">Альберт Эйнштейн</h2>
+                        <p class="person-description" data-i18n="einstein-description">Гениальный физик-теоретик, создатель теории относительности. Один из величайших умов в истории человечества, лауреат Нобелевской премии по физике.</p>
+
+                        <!-- Детали -->
+                        <div class="person-extras">
+                            <div class="epoch-line">
+                                <span class="epoch-badge epoch-classic" data-i18n="einstein-epoch">XX век</span>
+                            </div>
+                            <div class="badges">
+                                <span class="badge" data-i18n="einstein-badge1">Относительность 🌀</span>
+                                <span class="badge" data-i18n="einstein-badge2">Квантовая теория ✨</span>
+                            </div>
+                            <p class="mini-quote" data-i18n="einstein-quote">Переосмысление пространства и времени.</p>
+                        </div>
+
+                        <span class="person-link" data-i18n="learn-more">Узнать больше →</span>
+                    </div>
+                </a>
+
+                <!-- Генри Форд -->
+                <a href="person7.html" class="person-card" data-person="7">
+                    <div class="person-image">
+                        <img src="images/henry-ford.jpg" alt="Генри Форд" class="photo">
+                    </div>
+                    <div class="person-content">
+                        <h2 class="person-name" data-i18n="ford-title">Генри Форд</h2>
+                        <p class="person-description" data-i18n="ford-description">Основатель Ford Motor Company, изобретатель конвейерного производства. Революционизировал автомобильную индустрию, сделав автомобили доступными для обычных людей.</p>
+
+                        <!-- Детали -->
+                        <div class="person-extras">
+                            <div class="epoch-line">
+                                <span class="epoch-badge epoch-classic" data-i18n="ford-epoch">XIX-XX век</span>
+                            </div>
+                            <div class="badges">
+                                <span class="badge" data-i18n="ford-badge1">Конвейер ⚙️</span>
+                                <span class="badge" data-i18n="ford-badge2">Автоиндустрия 🚗</span>
+                            </div>
+                            <p class="mini-quote" data-i18n="ford-quote">Скорость и доступность для всех.</p>
+                        </div>
+
+                        <span class="person-link" data-i18n="learn-more">Узнать больше →</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Блок "Источники" -->
+            <section class="sources">
+                <h2 data-i18n="sources">Источники</h2>
+                <ul>
+                    <li><a href="https://ru.wikipedia.org/wiki/Марк_Цукерберг" target="_blank" data-i18n="source-mark">Википедия - Марк Цукерберг</a></li>
+                    <li><a href="https://ru.wikipedia.org/wiki/Дуров,_Павел_Валерьевич" target="_blank" data-i18n="source-pavel">Википедия - Павел Дуров</a></li>
+                    <li><a href="https://ru.wikipedia.org/wiki/Маск,_Илон" target="_blank" data-i18n="source-elon">Википедия - Илон Маск</a></li>
+                    <li><a href="https://ru.wikipedia.org/wiki/Гейтс,_Билл" target="_blank" data-i18n="source-bill">Википедия - Билл Гейтс</a></li>
+                    <li><a href="https://ru.wikipedia.org/wiki/Джобс,_Стив" target="_blank" data-i18n="source-steve">Википедия - Стив Джобс</a></li>
+                    <li><a href="https://ru.wikipedia.org/wiki/Эйнштейн,_Альберт" target="_blank" data-i18n="source-einstein">Википедия - Альберт Эйнштейн</a></li>
+                    <li><a href="https://ru.wikipedia.org/wiki/Форд,_Генри" target="_blank" data-i18n="source-ford">Википедия - Генри Форд</a></li>
+                    <li><a href="https://www.biography.com" target="_blank" data-i18n="source-biography">Biography.com - Биографии знаменитостей</a></li>
+                    <li><a href="https://www.forbes.com" target="_blank" data-i18n="source-forbes">Forbes - Статьи о технологиях и бизнесе</a></li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <!-- Кнопка "Наверх": стрелка + текст для скринридеров -->
+    <button id="back-to-top" class="back-to-top">
+        <span class="sr-only" data-i18n="back-to-top">Наверх ⬆️</span>
+    </button>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-i18n="footer-text">&copy; 2026 Итоговый проект</p>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="language.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генри Форд - Люди, изменившие мир</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="person-style.css">
+</head>
+<body>
+    <button id="lang-toggle" class="lang-toggle">EN</button>
+    
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="back-link" data-i18n="back-list">← Назад к списку</a>
+            <h1 class="header-title" data-i18n="ford-title">Генри Форд</h1>
+        </div>
+    </header>
+
+    <main class="person-detail">
+        <div class="container">
+            <div class="person-detail-content">
+                <div class="person-detail-image">
+                    <img src="images/henry-ford.jpg" alt="Генри Форд" class="detail-photo">
+                </div>
+                <div class="person-detail-info">
+                    <h2 class="detail-title" data-i18n="biography">Биография</h2>
+                    <div class="detail-text">
+                        <p data-i18n="ford-bio1">Генри Форд родился 30 июля 1863 года на ферме в штате Мичиган, США. С детства интересовался механикой. В 16 лет ушел из дома и стал учеником машиниста в Детройте.</p>
+                        
+                        <p data-i18n="ford-bio2">В 1903 году Форд основал Ford Motor Company. Его главным прорывом стало создание конвейерного производства, которое позволило массово производить автомобили. В 1908 году представил Model T - первый доступный автомобиль.</p>
+
+                        <button type="button" class="bio-toggle" data-i18n="bio-more">Подробнее</button>
+                        
+                        <p class="bio-extra" data-i18n="ford-bio3">Форд не только изменил автомобильную индустрию, но и социальную структуру общества. Он установил 8-часовой рабочий день и высокую заработную плату для своих рабочих, что стало стандартом для всей индустрии.</p>
+                        <p class="bio-extra" data-i18n="ford-bio4">Его подход к стандартизации и доступной цене сделал автомобиль частью повседневной жизни миллионов людей.</p>
+                        
+                        <h3 data-i18n="achievements">Основные достижения</h3>
+                        <ul>
+                            <li data-i18n="ford-achieve1">Изобретение конвейерного производства</li>
+                            <li data-i18n="ford-achieve2">Создание Ford Model T - первого массового автомобиля</li>
+                            <li data-i18n="ford-achieve3">Революция в организации труда</li>
+                            <li data-i18n="ford-achieve4">Установление 8-часового рабочего дня</li>
+                            <li data-i18n="ford-achieve5">Создание доступного транспорта для миллионов людей</li>
+                        </ul>
+
+                        <div class="key-contrib">
+                            <h3 data-i18n="key-contrib">Ключевой вклад</h3>
+                            <ul>
+                                <li data-i18n="ford-contrib1">Конвейер и массовое производство</li>
+                                <li data-i18n="ford-contrib2">Model T как доступный автомобиль</li>
+                            </ul>
+                        </div>
+                        
+                        <h3 data-i18n="influence">Влияние на мир</h3>
+                        <p data-i18n="ford-influence">Генри Форд изменил мир, сделав автомобиль доступным для обычных людей, а не только для богатых. Его конвейерное производство революционизировало промышленность и стало стандартом для всех отраслей. Форд показал, что массовое производство может сделать качественные товары доступными. Он также изменил отношение к рабочим, установив высокую зарплату и сократив рабочий день.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Интересный факт -->
+            <div class="interesting-fact">
+                <h3 data-i18n="interesting-fact">Интересный факт</h3>
+                <p data-i18n="ford-fact">Интересный факт: Генри Форд сказал: "Если бы я спросил людей, чего они хотят, они бы ответили: более быстрых лошадей". Он создал не то, что хотели люди, а то, что им было нужно.</p>
+            </div>
+
+            <!-- Почему именно он изменил мир -->
+            <div class="why-changed">
+                <h3 data-i18n="why-changed-world">Почему именно он изменил мир</h3>
+                <p data-i18n="ford-why">Генри Форд изменил мир, потому что он сделал автомобиль не роскошью, а средством передвижения для всех. Его конвейерное производство изменило всю промышленность и позволило массово производить качественные товары. Форд также изменил социальные условия, установив справедливые трудовые практики.</p>
+            </div>
+
+            <!-- Наследие и идеи -->
+            <div class="legacy-block">
+                <h3 data-i18n="legacy-title">Наследие и идеи</h3>
+                <p data-i18n="ford-legacy">Конвейер и массовое производство стали стандартом промышленности, а доступный автомобиль сформировал культуру мобильности.</p>
+            </div>
+
+            <!-- До / После -->
+            <div class="before-after">
+                <h3 data-i18n="before-after-title">До / После</h3>
+                <div class="before-after-grid">
+                    <div class="before-box">
+                        <span class="ba-label" data-i18n="before-label">До</span>
+                        <p data-i18n="ford-before">Автомобиль был роскошью для немногих.</p>
+                    </div>
+                    <div class="after-box">
+                        <span class="ba-label" data-i18n="after-label">После</span>
+                        <p data-i18n="ford-after">Автомобиль стал частью повседневной жизни.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Короткие факты -->
+            <div class="fact-cards">
+                <h3 data-i18n="facts-title">Короткие факты</h3>
+                <div class="fact-grid">
+                    <div class="fact-card">
+                        <div class="fact-value" data-i18n="ford-factcard1-value">1903</div>
+                        <div class="fact-label" data-i18n="ford-factcard1-label">Основание Ford</div>
+                    </div>
+                    <div class="fact-card">
+                        <div class="fact-value" data-i18n="ford-factcard2-value">1908</div>
+                        <div class="fact-label" data-i18n="ford-factcard2-label">Выпуск Model T</div>
+                    </div>
+                    <div class="fact-card">
+                        <div class="fact-value" data-i18n="ford-factcard3-value">1913</div>
+                        <div class="fact-label" data-i18n="ford-factcard3-label">Запуск конвейера</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Хронология -->
+            <div class="timeline">
+                <h3 data-i18n="timeline">Хронология</h3>
+                <div class="timeline-progress"><div class="progress-bar"></div></div>
+                <div class="timeline-item">
+                    <span class="timeline-year">1903</span>
+                    <div class="timeline-content">
+                        <strong data-i18n="ford-timeline1">1903 - Основание Ford Motor Company</strong>
+                        <p data-i18n="ford-timeline1-desc">Компания сосредоточилась на простых и надежных машинах.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-year">1908</span>
+                    <div class="timeline-content">
+                        <strong data-i18n="ford-timeline2">1908 - Выпуск Model T</strong>
+                        <p data-i18n="ford-timeline2-desc">Model T сделал автомобиль доступнее для среднего класса.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-year">1913</span>
+                    <div class="timeline-content">
+                        <strong data-i18n="ford-timeline3">1913 - Конвейер и массовое производство</strong>
+                        <p data-i18n="ford-timeline3-desc">Конвейер снизил стоимость и ускорил выпуск.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <span class="timeline-year">1927</span>
+                    <div class="timeline-content">
+                        <strong data-i18n="ford-timeline4">1927 - 15-миллионный автомобиль Model T</strong>
+                        <p data-i18n="ford-timeline4-desc">Массовость производства стала символом эпохи.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Что можно взять себе -->
+            <div class="takeaway">
+                <h3 data-i18n="takeaway-title">Что можно взять себе</h3>
+                <p data-i18n="ford-takeaway">Оптимизируй процессы — это ускоряет результат.</p>
+            </div>
+        </div>
+    </main>
+
+    <button id="back-to-top" class="back-to-top">
+        <span class="sr-only" data-i18n="back-to-top">Наверх ⬆️</span>
+    </button>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-i18n="footer-text">&copy; 2026 Итоговый проект</p>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="language.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
